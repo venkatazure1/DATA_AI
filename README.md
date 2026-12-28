@@ -1,2 +1,2 @@
-# R-TECH
-R TECH Assignments
+# DATA-AI
+Assignments
